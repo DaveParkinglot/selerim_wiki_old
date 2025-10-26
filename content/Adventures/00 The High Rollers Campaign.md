@@ -1,5 +1,5 @@
 ---
-{"publish":true,"aliases":["The High Rollers Campaign"],"created":"2025-10-16T09:27:58.000-04:00","modified":"2025-10-26T10:41:49.267-04:00","published":"2025-10-26T10:41:49.267-04:00","cssclasses":"","DM":"Jordan","Players":["Evan","Logan","Michael","Mike Doom","Peter","George","Fisher"],"Platform":["Foundry","Roll20"],"Sessions":71,"Start Date":"2022-07-25","End Date":"2024-05-24","In-World Start Date":"0263-08-07","In-World End Date":"0264-04-05","Authors":["Jordan"]}
+{"publish":true,"aliases":["The High Rollers Campaign"],"created":"2025-10-16T09:27:58.000-04:00","modified":"2025-10-26T10:57:31.181-04:00","published":"2025-10-26T10:57:31.181-04:00","cssclasses":"","DM":"Jordan","Players":["Evan","Logan","Michael","Mike Doom","Peter","George","Fisher"],"Platform":["Foundry","Roll20"],"Sessions":71,"Start Date":"2022-07-25","End Date":"2024-05-24","In-World Start Date":"0263-08-07","In-World End Date":"0264-04-05","Authors":["Jordan"]}
 ---
 
 The OG campaign.
@@ -9,7 +9,7 @@ The OG campaign.
 - **DM**: Jordan
 - **Platform:** Foundry,Roll20
 - **Sessions:** 71
-- **Start Dates:** 2022-07-25 - 2024-05-24
+- **Dates:** 2022-07-25 - 2024-05-24
 - **In-World Dates:** 0263-08-07 - 0264-04-05
 
 # Players & Characters
