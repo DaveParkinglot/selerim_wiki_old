@@ -1,5 +1,5 @@
 ---
-{"publish":true,"aliases":["Vlorngroth - 2 Manor 2 Madness"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-26T11:46:44.336-04:00","published":"2025-10-26T11:46:44.336-04:00","cssclasses":"","DM":"Jordan","Players":["Peter","Laura","Mike Doom","Leah","Michael"],"Platform":"Foundry","Sessions":1,"Start Date":"2025-04-02","Authors":["Jordan"],"In-World Start Date":"264-10-23"}
+{"publish":true,"aliases":["Vlorngroth - 2 Manor 2 Madness"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-26T12:49:59.099-04:00","published":"2025-10-26T12:49:59.099-04:00","cssclasses":"","DM":"Jordan","Players":["Peter","Laura","Mike Doom","Leah","Michael"],"Platform":"Foundry","Sessions":1,"Start Date":"2025-04-02","In-World Start Date":"265-03-23","Authors":["Jordan"]}
 ---
 
 # Details
@@ -7,7 +7,7 @@
 - **Platform:** Foundry
 - **Sessions:** 1
 - **Run Dates:** 2025-04-02
-- **In-World Dates:** 264-10-23
+- **In-World Dates:** 265-03-23
 
 # Adventure Premise
 - In the subterranean city of [[Places/Vlorngroth]], you serve as a familiar of [[NPCs/Vlorngroth/Count Calloway Duskveil]], a powerful yet reclusive vampire.

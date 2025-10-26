@@ -1,11 +1,12 @@
 ---
-{"publish":true,"created":"2025-10-02T12:18:30.000-04:00","modified":"2025-10-22T09:32:20.231-04:00","published":"2025-10-22T09:32:20.231-04:00","cssclasses":"","Age":"35","Ancestry":["Goblin","Kobold","Mutant"],"Gender":"Male","Location":["[[Vlorngroth]]"],"Role":["Familiar"],"Affiliation":["None"],"Appearances":["[[20 Vlorngroth - 2 Manor 2 Madness]]","[[28 Vlorngroth - Vampire Weekday]]"],"Status":"Alive","Authors":["Jordan"]}
+{"publish":true,"created":"2025-10-02T12:18:30.000-04:00","modified":"2025-10-26T12:21:00.567-04:00","published":"2025-10-26T12:21:00.567-04:00","cssclasses":"","Age":"35","Ancestry":["Goblin","Kobold","Mutant"],"Gender":"Male","Location":["[[Vlorngroth]]"],"Role":["Familiar"],"Affiliation":["None"],"Appearances":["[[20 Vlorngroth - 2 Manor 2 Madness]]","[[28 Vlorngroth - Vampire Weekday]]"],"Status":"Alive","Authors":["Jordan"]}
 ---
 
 ![[z_assets/morbus.png|300]]
 
 # Overview
 - Morbus is a disgusting goblin kobold hybrid, further mutated by experiments done to him by [[NPCs/Vlorngroth/Count Calloway Duskveil]].
+- On more than one occasion, Morbus' body has been entirely dismantled while doing odd jobs for Count Duskveil, but he is always stitched back together by his master.
 - Morbus is fiercely loyal to Duskveil, and claims to be the longest tenured familiar in the employe of Count Duskveil with 16 dedicated years of service.
 
 # Key Details
