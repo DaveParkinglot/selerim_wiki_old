@@ -1,13 +1,13 @@
 ---
-{"publish":true,"aliases":["The White Grove - Summer Vacation"],"created":"2025-08-16T21:13:04.000-04:00","modified":"2025-10-22T21:24:12.303-04:00","published":"2025-10-22T21:24:12.303-04:00","cssclasses":"","DM":"Jordan","Players":["Ethan","Mike Doom","Brian","Bishop"],"Platform":"Foundry","Sessions":4,"Start Date":"2025-08-21","End Date":"2025-10-15","Authors":["Jordan"]}
+{"publish":true,"aliases":["The White Grove - Summer Vacation"],"created":"2025-08-16T21:13:04.000-04:00","modified":"2025-10-26T12:03:42.960-04:00","published":"2025-10-26T12:03:42.960-04:00","cssclasses":"","DM":"Jordan","Players":["Ethan","Mike Doom","Brian","Bishop"],"Platform":"Foundry","Sessions":4,"Start Date":"2025-08-21","End Date":"2025-10-15","Authors":["Jordan"],"In-World Start Date":"265-07-18","In-World End Date":"265-08-02"}
 ---
 
 # Details
 - **DM**: Jordan
 - **Platform:** Foundry
 - **Sessions:** 4
-- **Start Date:** 2025-08-21
-- **End Date:** 2025-10-15
+- **Dates:** 2025-08-21
+- **In-World Dates:** 265-07-18 - 265-08-02
 
 # Adventure Premise
 - Over summer break, Headmaster [[NPCs/The White Grove/Arctur Execlostrabaum]] has challenged the students of [[Places/The White Grove]] to a competitive off-campus scavenger hunt.

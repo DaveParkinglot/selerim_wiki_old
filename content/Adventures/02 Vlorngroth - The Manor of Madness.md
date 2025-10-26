@@ -1,5 +1,5 @@
 ---
-{"publish":true,"aliases":["Vlorngroth - The Manor of Madness"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-22T21:23:04.459-04:00","published":"2025-10-22T21:23:04.459-04:00","cssclasses":"","DM":"Jordan","Players":["George","Mike Doom","Peter","Ethan"],"Platform":"Roll20","Sessions":2,"Start Date":"2023-07-06","End Date":"2023-07-12","Authors":["Jordan"]}
+{"publish":true,"aliases":["Vlorngroth - The Manor of Madness"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-26T11:41:57.712-04:00","published":"2025-10-26T11:41:57.712-04:00","cssclasses":"","DM":"Jordan","Players":["George","Mike Doom","Peter","Ethan"],"Platform":"Roll20","Sessions":2,"Start Date":"2023-07-06","End Date":"2023-07-12","In-World Start Date":"264-01-11","Authors":["Jordan"]}
 ---
 
 Handouts:
@@ -10,8 +10,8 @@ Handouts:
 - **DM**: Jordan
 - **Platform:** Roll20
 - **Sessions:** 2
-- **Start Date:** 2023-07-06
-- **End Date:** 2023-07-12
+- **Run Dates:** 2023-07-06 - 2023-07-12
+- **In-World Dates:** 264-01-11
 
 # Adventure Premise
 - You will play as a group of Inquisitor Initiates in the city of [[Places/Vlorngroth]].
@@ -20,7 +20,7 @@ Handouts:
 - Unfortunately, the prophecy is not too clear on which resident is the prophesied one…
 
 # Outcomes
-- Despite the misinterpretations of [[Lolth]]'s prophecy, the Inquisitor Initiates were successful in using a [[Blackfyre Orb]] to summon the draegloth demigod Proklor the Despoiler to the material plane of Selerim, with minimal collateral damage.
+- Despite the misinterpretations of [[Lolth]]'s prophecy, the Inquisitor Initiates were successful in using a [[Blackfyre Orb]] to summon the draegloth demigod [[NPCs/Legends/Proklor the Despoiler]] to the material plane of Selerim, with minimal collateral damage.
 - After a trial of wits and blades, Proklor pledged his services to the cause of the Vlorn Dynasty and its High Lord, [[Jorad Kranicz]].
 - [[Dyksin Poesie]], the Duergar Barbarian who was initially the leader of the party, accidentally dealt a killing blow to the asylum resident Prince Thalgrim the Desolate.
 - [[Spymaster Valnex]] warned that anyone who kills a resident would in turn be executed (as the resident could have been the prophesied one).

@@ -1,12 +1,13 @@
 ---
-{"publish":true,"aliases":["The Crimsonclaw Bounty"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-22T21:26:52.108-04:00","published":"2025-10-22T21:26:52.108-04:00","cssclasses":"","DM":"Jordan","Players":["Ethan","Devin","Mike Doom"],"Platform":"Foundry","Sessions":1,"Start Date":"2025-05-14","Authors":["Jordan"]}
+{"publish":true,"aliases":["The Crimsonclaw Bounty"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-26T11:45:53.205-04:00","published":"2025-10-26T11:45:53.205-04:00","cssclasses":"","DM":"Jordan","Players":["Ethan","Devin","Mike Doom"],"Platform":"Foundry","Sessions":1,"Start Date":"2025-05-14","In-World Start Date":"264-09-05","Authors":["Jordan"]}
 ---
 
 # Details
 - **DM**: Jordan
 - **Platform:** Foundry
 - **Sessions:** 1
-- **Start Date:** 2025-05-14
+- **Run Dates:** 2025-05-14
+- **In-World Dates:** 264-09-05
 
 # Adventure Premise
 - For a sleepy fishing village, [[Places/Crabbley]] has always had more than its fair share of threats from both the land and the sea.

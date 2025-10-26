@@ -1,12 +1,13 @@
 ---
-{"publish":true,"aliases":["The Hunt for Pill'Grim"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-22T21:26:07.504-04:00","published":"2025-10-22T21:26:07.504-04:00","cssclasses":"","DM":"Jordan","Players":["Peter","Leah","Evan","Alex","Mike Doom"],"Platform":"In person","Sessions":1,"Start Date":"2023-11-25","Authors":["Jordan"]}
+{"publish":true,"aliases":["The Hunt for Pill'Grim"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-26T11:42:10.975-04:00","published":"2025-10-26T11:42:10.975-04:00","cssclasses":"","DM":"Jordan","Players":["Peter","Leah","Evan","Alex","Mike Doom"],"Platform":"In person","Sessions":1,"Start Date":"2023-11-25","In-World Start Date":"263-11-25","Authors":["Jordan"]}
 ---
 
 # Details
 - **DM**: Jordan
 - **Platform:** In person
 - **Sessions:** 1
-- **Start Date:** 2023-11-25
+- **Run Dates:** 2023-11-25
+- **In-World Dates:** 263-11-25
 
 # Adventure Premise
 - Many automatons created by the renowned inventor [[NPCs/Tanglewood Peninsula/Dillon Lonergan]] malfunctioned under mysterious circumstances last week, wreaking havoc across all of [[Places/Crabbley]].

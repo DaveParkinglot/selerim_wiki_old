@@ -1,13 +1,13 @@
 ---
-{"publish":true,"aliases":["Morganth's LEGION OF DOOM"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-22T21:23:29.311-04:00","published":"2025-10-22T21:23:29.311-04:00","cssclasses":"","DM":"Jordan","Players":["Kyle","Laura","Mike Doom","Ethan"],"Platform":"Foundry","Sessions":2,"Start Date":"2025-01-22","End Date":"2025-01-29","Authors":["Jordan"]}
+{"publish":true,"aliases":["Morganth's LEGION OF DOOM"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-26T11:47:00.870-04:00","published":"2025-10-26T11:47:00.870-04:00","cssclasses":"","DM":"Jordan","Players":["Kyle","Laura","Mike Doom","Ethan"],"Platform":"Foundry","Sessions":2,"Start Date":"2025-01-22","End Date":"2025-01-29","In-World Start Date":"264-07-03","In-World End Date":"264-07-14","Authors":["Jordan"]}
 ---
 
 # Details
 - **DM**: Jordan
 - **Platform:** Foundry
 - **Sessions:** 2
-- **Start Date:** 2025-01-22
-- **End Date:** 2025-01-29
+- **Run Dates:** 2025-01-22 - 2025-01-29
+- **In-World Dates:** 264-07-03 - 264-07-14
 
 # Adventure Premise
 - Your brilliant leader, the wicked sorcerer [[Factions/Morganth's Legion of Doom\|MORGANTH'S LEGION OF DOOM]], you will aid your master even unto death. As such, you have agreed to infiltrate the accursed city and locate the warlock's tomb.

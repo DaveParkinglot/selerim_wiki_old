@@ -1,12 +1,13 @@
 ---
-{"publish":true,"aliases":["Spring Cleaning in Scrimshaw City"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-22T21:26:49.669-04:00","published":"2025-10-22T21:26:49.669-04:00","cssclasses":"","DM":"Jordan","Players":["Mike Doom","Laura","Brian"],"Platform":"Foundry","Sessions":1,"Start Date":"2025-05-01","Authors":["Jordan"]}
+{"publish":true,"aliases":["Spring Cleaning in Scrimshaw City"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-26T11:46:34.577-04:00","published":"2025-10-26T11:46:34.577-04:00","cssclasses":"","DM":"Jordan","Players":["Mike Doom","Laura","Brian"],"Platform":"Foundry","Sessions":1,"Start Date":"2025-05-01","In-World Start Date":"265-04-15","Authors":["Jordan"]}
 ---
 
 # Details
 - **DM**: Jordan
 - **Platform:** Foundry
 - **Sessions:** 1
-- **Start Date:** 2025-05-01
+- **Run Dates:** 2025-05-01
+- **In-World Dates:** 265-04-15
 
 # Adventure Premise
 - Every year, demons from across Selerim (and beyond) converge on [[Places/Scrimshaw City]] in an attempt to re-open the abyssal rift that rages beneath the city.

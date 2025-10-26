@@ -1,12 +1,13 @@
 ---
-{"publish":true,"aliases":["The Rentpire Strikes Back"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-22T21:26:25.994-04:00","published":"2025-10-22T21:26:25.994-04:00","cssclasses":"","DM":"Jordan","Players":["Michael","Bishop","Mike Doom","Bucher"],"Platform":"Foundry","Sessions":1,"Start Date":"2024-09-12","Authors":["Jordan"]}
+{"publish":true,"aliases":["The Rentpire Strikes Back"],"created":"2025-07-25T14:10:28.000-04:00","modified":"2025-10-26T11:42:35.862-04:00","published":"2025-10-26T11:42:35.862-04:00","cssclasses":"","DM":"Jordan","Players":["Michael","Bishop","Mike Doom","Bucher"],"Platform":"Foundry","Sessions":1,"Start Date":"2024-09-12","In-World Start Date":"264-06-23","In-World End Date":"264-06-27","Authors":["Jordan"]}
 ---
 
 # Details
 - **DM**: Jordan
 - **Platform:** Foundry
 - **Sessions:** 1
-- **Start Date:** 2024-09-12
+- **Run Dates:** 2024-09-12
+- **In-World Dates:** 264-06-23 - 264-06-27
 
 # Adventure Premise
 - It has been 3 months since the brave and patriotic adventuring party ISIS-T slew Ringleader Redtusk on behalf of Dick Gunbarrel and the [[Crillville Defense Force]] (CDF). Somehow, in this short span of time, an even more insidious threat has arisen...

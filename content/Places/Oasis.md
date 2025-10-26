@@ -1,0 +1,1 @@
+desert town in the [[Forsaken Expanse]] run by [[NPCs/Tanglewood Peninsula/Blackhorn the Barbarian]] and his Rough Riders
