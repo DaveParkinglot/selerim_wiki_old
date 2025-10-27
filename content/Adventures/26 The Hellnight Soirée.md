@@ -1,5 +1,5 @@
 ---
-{"publish":true,"aliases":["The Hellnight Soirée"],"created":"2025-08-03T20:47:11.000-04:00","modified":"2025-10-26T12:05:00.590-04:00","published":"2025-10-26T12:05:00.590-04:00","cssclasses":"","DM":"Jordan","Players":["Laura","Brian","Mike Doom"],"Platform":"Foundry","Sessions":1,"Start Date":"2025-08-07","In-World Start Date":"265-06-28","Authors":["Jordan"]}
+{"publish":true,"aliases":["The Hellnight Soirée"],"created":"2025-08-03T20:47:11.000-04:00","modified":"2025-10-27T10:19:54.798-04:00","published":"2025-10-27T10:19:54.798-04:00","cssclasses":"","DM":"Jordan","Players":["Laura","Brian","Mike Doom"],"Platform":"Foundry","Sessions":1,"Start Date":"2025-08-07","In-World Start Date":"265-06-28","Authors":["Jordan"]}
 ---
 
 # Details
@@ -20,7 +20,7 @@
 - They were unable to talk down [[NPCs/Other/Chauncy the Unrepentant]] from a fight, but soundly defeated him and sent him back to the Lower Planes, 
 - They cleverly pitted the entourages of [[NPCs/Other/Baron Neffery]] and [[NPCs/Other/Pazuzu]] against each other while eating hors d'oeuvres.
 - Towards the end of the evening, they sparked a fight in the ballroom which erupted into a brutal full blown melee.
-- The entourages of both [[NPCs/Other/Baron Neffery\|Baron]] were severely weakened, and their new Fiend Feud will prevent either of them from initiating a hostile takeover of [[NPCs/Scrimshaw City/Hugh Mann]]'s Fiend Franchise in [[Places/Scrimshaw City]].
+- The entourages of both [[NPCs/Other/Baron Neffery]] and [[NPCs/Other/Pazuzu]] were severely weakened, and their new Fiend Feud will probably prevent either of them from initiating a hostile takeover of [[NPCs/Scrimshaw City/Hugh Mann]]'s Fiend Franchise in [[Places/Scrimshaw City]].
 
 # Players & Characters
 | Player              | Character Name           | Race    | Class   |
