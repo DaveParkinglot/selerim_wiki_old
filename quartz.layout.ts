@@ -8,7 +8,7 @@ export const sharedPageComponents: SharedLayout = {
   afterBody: [],
   footer: Component.Footer({
     links: {
-      GitHub: "https://github.com/DaveParkinglot/selerim_wiki",
+      "GitHub Repo": "https://github.com/DaveParkinglot/selerim_wiki",
       "D&D Discord Community": "https://discord.gg/2HJh5jbmYw",
     },
   }),
