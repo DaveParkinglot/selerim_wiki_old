@@ -61,7 +61,7 @@ const config: QuartzConfig = {
     transformers: [
       Plugin.FrontMatter(),
       Plugin.CreatedModifiedDate({
-        priority: ["frontmatter", "git", "filesystem"],
+        priority: ["filesystem", "frontmatter", "git"],
       }),
       Plugin.SyntaxHighlighting({
         theme: {
