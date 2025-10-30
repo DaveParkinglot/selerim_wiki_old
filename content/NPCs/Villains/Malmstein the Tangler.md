@@ -1,0 +1,45 @@
+---author: Jordan
+
+Age: "48"
+Ancestry:
+  - Half-Elf
+Gender: Male
+Location:
+  - Tanglewood Peninsula
+Role:
+  - Eco-Terrorist, Druid
+Affiliation:
+  - "[[The Tanglers]]"
+Appearances:
+  - "[[Adventures/00 The High Rollers Campaign]]"
+Status: Deceased
+Authors: [Jordan]
+---
+![[z_assets/malmstein.png|300]]
+
+# Overview
+- One very angry druid, and the former leader of the eco-terrorist organization [[The Tanglers]]. 
+- He crashed the [[Selerim Worldbuilding/Holidays/Crab Fest]] and caused quite an issue for [[Places/Crabbley]] and [[Places/Crillville]], but he was put in his place one fateful Monday during the Invasion of Crillville.
+- Ultimately, he was captured by [[Player Characters/The High Rollers/The High Rollers]] and impaled on [[NPCs/Tanglewood Peninsula/Dick Gunbarrel]]'s greatsword.
+
+# Key Details
+- **Age**: `= this.Age`
+- **Ancestry**: `= this.Ancestry`
+- **Gender**: `= this.Gender`
+- **Location**: `= this.Location`
+- **Role**: `= this.Role`
+- **Affiliation:** `= this.Affiliation`
+- **Appearances:** `= this.Appearances`
+- **Status:** `= this.Status`
+
+# Attributes
+- **Voice**: Deep harsh and angry
+- **Traits**: Angry at civilization
+- **Goals:** Unabomber lite. Rid the wilds of the scourge called "civilization"
+- **Appearance**: Tall guy with tribal vestments
+
+# Relationships
+
+| Name                     | Relationship |
+| ------------------------ | ------------ |
+| [[NPCs/Tanglewood Peninsula/Montronee Treespring]] | Mentor       |
