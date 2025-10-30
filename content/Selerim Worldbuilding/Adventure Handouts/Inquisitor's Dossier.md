@@ -1,6 +1,7 @@
 ---
-Authors: [Jordan Nolte]
+{"publish":true,"created":"2025-08-22T12:42:41.000-04:00","modified":"2025-10-29T22:36:58.832-04:00","published":"2025-10-29T22:36:58.832-04:00","cssclasses":"","Authors":["Jordan Nolte"]}
 ---
+
 
 Handout from [[Adventures/02 Vlorngroth - The Manor of Madness]]
 
