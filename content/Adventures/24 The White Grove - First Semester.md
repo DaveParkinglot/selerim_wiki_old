@@ -1,9 +1,9 @@
 ---
-{"publish":true,"aliases":["The White Grove- First Semester"],"created":"2025-07-27T17:44:31.000-04:00","modified":"2025-10-30T12:13:48.736-04:00","published":"2025-10-30T12:13:48.736-04:00","cssclasses":"","Players":["Ethan","Mike Doom","Brian"],"Platform":"Foundry","Sessions":1,"Start Date":"2025-07-10","In-World Start Date":"265-04-22","In-World End Date":"265-04-27","Author":"Jordan"}
+{"publish":true,"aliases":["The White Grove- First Semester"],"created":"2025-07-27T17:44:31.000-04:00","modified":"2025-10-30T12:21:57.359-04:00","published":"2025-10-30T12:21:57.359-04:00","cssclasses":"","DM":"Jordan","Players":["Ethan","Mike Doom","Brian"],"Platform":"Foundry","Sessions":1,"Start Date":"2025-07-10","In-World Start Date":"265-04-22","In-World End Date":"265-04-27","Author":"Jordan"}
 ---
 
 # Details
-- **DM**: `= this.DM`
+- **DM**: Jordan
 - **Platform:** Foundry
 - **Sessions:** 1
 - **Dates:** 2025-07-10
