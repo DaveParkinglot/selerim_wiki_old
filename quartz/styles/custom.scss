@@ -1,0 +1,18 @@
+@use "./base.scss";
+#leaflet-map {
+  height: 1536px;
+}
+// put your custom CSS here!
+// Adding some spacing between entries in the explorer
+div.explorer {
+    .overflow {
+        li {
+            li {
+                margin-bottom: 0.3rem;
+            }
+            &:last-child {
+                margin-bottom: 0;
+            }
+        }
+    }
+}
